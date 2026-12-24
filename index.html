@@ -33,13 +33,13 @@ html.stins .sus::before{opacity:0}
 .piesa.e3d .strat,.piesa.e3d .maneta{display:none}
 model-viewer{background:transparent;--poster-color:transparent;--progress-bar-height:0px}.piesa:not(.e3d) model-viewer{visibility:hidden}
 .maneta{position:absolute;left:43%;top:42%;width:17%;height:17%;border-radius:50%;z-index:2;-webkit-tap-highlight-color:transparent}
-.pal{position:relative;margin-left:auto}.pereti{position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);display:flex;padding:1px 4px;border-radius:999px;background:#fff;border:1px solid rgb(31 31 31/.22);pointer-events:auto}.pereti[hidden]{display:none}.rd[aria-expanded=true]{background:#14201F;color:#fff;border-color:rgb(255 255 255/.45)}.rd[aria-expanded=true]::before{display:none}
+.pal{position:relative;margin-left:auto}.pereti{position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);display:flex;padding:1px 4px;border-radius:999px;background:var(--bg);border:1px solid color-mix(in oklab,var(--ink) 60%,transparent);pointer-events:auto;transition:background-color .35s}.pereti[hidden]{display:none}.rd[aria-expanded=true]::before{display:none}
 .p,.f{display:grid;place-items:center;width:44px;height:44px;border-radius:50%}
-.p i{width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgb(20 32 31/.28)}
-.p[aria-checked=true] i{box-shadow:0 0 0 1px rgb(20 32 31/.28),0 0 0 3px #fff,0 0 0 5px #14201F}.p:focus-visible{outline-color:#14201F;outline-offset:-2px}
+.p i{width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px color-mix(in oklab,var(--ink) 45%,transparent)}
+.p[aria-checked=true] i{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}.p:focus-visible{outline-offset:-2px}
 .unelte{position:absolute;inset:14px 0 26px auto;display:flex;flex-direction:column;align-items:flex-end;gap:10px;z-index:3;pointer-events:none}
-.rd{position:relative;pointer-events:auto;width:48px;height:48px;border-radius:50%;border:1px solid rgb(31 31 31/.22);background:rgb(255 255 255/.9);color:#14201F;display:flex;align-items:center;justify-content:center;transition:background-color .2s,color .2s}
-.rd:hover{background:#fff}.rd[aria-pressed=true]{background:#14201F;color:#fff;border-color:rgb(255 255 255/.45)}.rd[aria-busy=true] svg{opacity:.35}
+.rd{position:relative;pointer-events:auto;width:48px;height:48px;border-radius:50%;border:1px solid color-mix(in oklab,var(--ink) 60%,transparent);color:var(--ink);display:flex;align-items:center;justify-content:center;transition:color .35s,border-color .35s}
+.rd:hover{border-color:var(--ink)}.rd[aria-pressed=true],.rd[aria-expanded=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.rd[aria-busy=true] svg{opacity:.35}
 .rd::before{content:attr(aria-label);position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);white-space:nowrap;font-size:15px;color:var(--ink);opacity:0;pointer-events:none;transition:opacity .15s}.rd:hover::before,.rd:focus-visible::before{opacity:1}
 .rdl::before{right:0;top:auto;bottom:calc(100% + 10px);transform:none}.rdl{margin-top:auto}.rdl span{display:none}.taie{display:none}.rd[aria-pressed=true] .taie{display:inline}
 /* alegerile */
@@ -86,7 +86,7 @@ html.stins dialog .strat img{filter:none}
  nav{display:none}header{padding-block:8px}
  .sus{grid-template-columns:minmax(0,1fr);min-height:0;align-items:start}
  .piesa{width:min(112%,560px);margin:-4% -6% -3%}
- .unelte{inset:0 0 auto auto;top:4px;height:min(calc(112vw - 80px),500px);gap:8px}.rd{width:44px;height:44px}.rd::before{display:none}.rdl{width:auto;border-radius:22px;padding:0 14px 0 11px;gap:8px}.rdl span{display:inline;font-size:15px;font-weight:500;white-space:nowrap}
+ .unelte{inset:0 0 auto auto;top:4px;height:min(calc(112vw - 60px),520px);gap:8px}.rd{width:44px;height:44px}.rd::before{display:none}.rdl{width:auto;border-radius:22px;padding:0 14px 0 11px;gap:8px}.rdl span{display:inline;font-size:15px;font-weight:500;white-space:nowrap}
  .titlu{margin-bottom:18px}
  .cap,.cote{grid-template-columns:minmax(0,1fr)}
  .toate{grid-template-columns:repeat(2,minmax(0,1fr))}.toate button:last-child:nth-child(odd){grid-column:1/-1;width:50%;margin:auto}
